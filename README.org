@@ -84,6 +84,9 @@ Note: -1 for the header and -1 for the canceled event
 |-----------------------------------+------------+----------------------------|
 | *Fighters*                        |     *Date* | *[[Notes][Notes]]*                    |
 |-----------------------------------+------------+----------------------------|
+| E. Navarreto vs. O'Shaqie Foster  | 10.24.2026 | IBF,WBC,WBO Super Feather  |
+| Dalton Smith vs. Alberto Puello   | 10.24.2026 | WBC Super Light            |
+| Albert Gonzalez vs. E. Vazquez    | 10.24.2026 | Edward                     |
 | Ryan Garcia vs. Conor Benn        | 09.13.2026 |                            |
 | Dave Allen vs. Thomas Carty       | 09.05.2026 | fell out of ring           |
 | Moses Itauma vs. Filip Hrgovic    | 08.29.2026 | *FOYC IBF Heavy*           |
